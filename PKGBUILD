@@ -8,7 +8,7 @@ _linuxprefix=linux66-rt
 
 pkgname="${_linuxprefix}-nvidia-570xx-open"
 pkgver=570.195.03
-pkgrel=4
+pkgrel=5
 pkgdesc="NVIDIA open kernel modules for ${_linuxprefix}"
 arch=('x86_64')
 url="https://www.nvidia.com/"
